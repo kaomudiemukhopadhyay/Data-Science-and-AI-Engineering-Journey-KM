@@ -568,6 +568,166 @@ Resources should be periodically reviewed for:
 New resources should be added only when they provide meaningful educational value.
 
 ---
+## 14. Recommended Courses, Video Channels and Practical Learning Resources
+
+The following curated resources complement the 22-level Data Science and AI Engineering curriculum through structured lectures, mathematical explanations, programming exercises, practical implementations and engineering case studies.
+
+Primary resources provide the main learning direction. Supplementary resources should be selected according to individual knowledge gaps and practical requirements.
+
+The collection includes video channels, academic courses, textbooks, official documentation and implementation repositories.
+
+---
+
+### Phase 1 — Programming, Mathematics and Data Foundations
+
+| Level | Learning Area | Primary Learning Resource | Supplementary Resource |
+| :---: | :--- | :--- | :--- |
+| 01 | Python Programming | [Harvard CS50P](https://cs50.harvard.edu/python/) | [Corey Schafer](https://www.youtube.com/@coreyms) |
+| 01 | Data Structures and Algorithms | [Abdul Bari](https://www.youtube.com/@abdul_bari) | [NeetCode](https://neetcode.io/roadmap) · [MIT Algorithms](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/) |
+| 02 | Linear Algebra and Calculus | [3Blue1Brown](https://www.youtube.com/@3blue1brown) | [MIT OpenCourseWare](https://www.youtube.com/@mitocw) |
+| 02 | Probability and Statistics | [StatQuest](https://www.youtube.com/@statquest) | [MIT Probability and Statistics](https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/) |
+| 03 | SQL and Database Engineering | [techTFQ](https://www.youtube.com/channel/UCnz-ZXXER4jOvuED5trXfEA) | [Hussein Nasser](https://www.youtube.com/@hnasr) · [PostgreSQL Tutorial](https://www.postgresql.org/docs/current/tutorial.html) |
+| 04 | Data Analytics and Business Intelligence | [Alex The Analyst](https://www.youtube.com/@AlexTheAnalyst) | [Guy in a Cube](https://www.youtube.com/@GuyInACube) · [Leila Gharani](https://www.youtube.com/channel/UCJtUOos_MwJa_Ewii-R3cJA) |
+| 05 | Data Engineering | [Data Engineering Zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp) | [DataTalks.Club](https://www.youtube.com/@DataTalksClub) |
+
+---
+
+### Phase 2 — Machine Learning, Deep Learning and NLP
+
+| Level | Learning Area | Primary Learning Resource | Supplementary Resource |
+| :---: | :--- | :--- | :--- |
+| 06 | Machine Learning and Data Science | [Machine Learning Zoomcamp](https://github.com/DataTalksClub/machine-learning-zoomcamp) | [StatQuest](https://www.youtube.com/@statquest) · [Google ML Crash Course](https://developers.google.com/machine-learning/crash-course/) |
+| 06 | Time Series and Forecasting | [Forecasting: Principles and Practice](https://otexts.com/fpp3/) | [Rob Hyndman — Video Lectures](https://pwt.robjhyndman.com/hyndsight/fpp3_videos.html) · [Python Forecasting with statsmodels](https://www.statsmodels.org/stable/examples/notebooks/generated/statespace_forecasting.html) |
+| 06 | Recommendation Systems | [Google Recommendation Systems Course](https://developers.google.com/machine-learning/recommendation) | [Machine Learning Zoomcamp](https://github.com/DataTalksClub/machine-learning-zoomcamp) |
+| 07 | Deep Learning | [Andrej Karpathy — Neural Networks: Zero to Hero](https://karpathy.ai/zero-to-hero.html) | [PyTorch Tutorials](https://docs.pytorch.org/tutorials/) |
+| 07 | Computer Vision | [Stanford CS231n](https://cs231n.stanford.edu/) | [TensorFlow CNN Tutorial](https://www.tensorflow.org/tutorials/images/cnn) |
+| 08 | Classical Natural Language Processing | [Natural Language Processing with Python](https://www.nltk.org/book/) | [CampusX](https://www.youtube.com/channel/UCCWi3hpnq_Pe03nGxuS7isg) |
+| 08 | Advanced Natural Language Processing | [Stanford CS224N](https://web.stanford.edu/class/cs224n/) | [Hugging Face](https://www.youtube.com/@HuggingFace) |
+| 09 | Transformers and Large Language Models | [Hugging Face LLM Course](https://huggingface.co/learn/llm-course/) | [Karpathy — Build GPT from Scratch](https://www.youtube.com/watch?v=kCc8FmEb1nY) |
+
+The Forecasting: Principles and Practice materials primarily use R. Python learners can apply the underlying forecasting concepts through statsmodels and other appropriate Python libraries.
+
+---
+
+### Phase 3 — Advanced Generative AI and Agentic Systems
+
+| Level | Learning Area | Primary Learning Resource | Supplementary Resource |
+| :---: | :--- | :--- | :--- |
+| 10 | Generative AI Engineering | [Full Stack Deep Learning — LLM Bootcamp](https://fullstackdeeplearning.com/llm-bootcamp/) | [DeepLearning.AI](https://www.youtube.com/channel/UCcIXc5mJsHVYTZR1maL5l9w) |
+| 11 | Retrieval-Augmented Generation | [LangChain — RAG From Scratch](https://github.com/langchain-ai/rag-from-scratch) | [LangChain YouTube](https://www.youtube.com/@LangChain) |
+| 12 | Model Fine-Tuning and Alignment | [Hugging Face Smol Course](https://huggingface.co/learn/smol-course/en/unit0/1) | [Sam Witteveen](https://www.youtube.com/@samwitteveenai) |
+| 13 | Context Engineering | [LangChain — Context Engineering in Agents](https://docs.langchain.com/oss/python/langchain/context-engineering) | [LangGraph Academy](https://academy.langchain.com/courses/intro-to-langgraph) |
+| 13 | Memory and Persistence | [LangGraph Persistence](https://docs.langchain.com/oss/python/langgraph/persistence) | [LangGraph Academy](https://academy.langchain.com/courses/intro-to-langgraph) |
+| 14 | Agentic AI and Multi-Agent Systems | [Hugging Face Agents Course](https://huggingface.co/learn/agents-course/) | [LangGraph Academy](https://academy.langchain.com/courses/intro-to-langgraph) |
+| 15 | AI Risk Management and Security | [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) | [OWASP GenAI Security Learning](https://genai.owasp.org/learning-video/) |
+| 15 | AI Evaluation, Calibration and Fairness | [Ragas](https://docs.ragas.io/en/stable/) | [Probability Calibration](https://scikit-learn.org/stable/modules/calibration.html) · [Google ML Fairness](https://developers.google.com/machine-learning/crash-course/fairness) |
+| 16 | Research and Experimental Methodology | [The Turing Way](https://book.the-turing-way.org/) | [PyData](https://www.youtube.com/@PyDataTV) |
+
+Framework-specific tutorials should be supplemented with independent implementations and version-compatible documentation.
+
+Retrieval evaluation, model calibration, fairness and security address different aspects of AI reliability and should be evaluated separately.
+
+---
+
+### Phase 4 — Software Engineering and Production AI Systems
+
+| Level | Learning Area | Primary Learning Resource | Supplementary Resource |
+| :---: | :--- | :--- | :--- |
+| 17 | Application and Software Engineering | [ArjanCodes](https://www.youtube.com/channel/UCVhQ2NnY5Rskt6UjCUkJ_DA) | [FastAPI Official Tutorial](https://fastapi.tiangolo.com/tutorial/) |
+| 18 | Distributed Systems and Workflows | [Hussein Nasser](https://www.youtube.com/@hnasr) | [MIT Distributed Systems](https://pdos.csail.mit.edu/6.824/) · [RabbitMQ Tutorials](https://www.rabbitmq.com/tutorials) |
+| 19 | Cloud Computing and DevOps | [TechWorld with Nana](https://www.youtube.com/channel/UCdngmbVKX1Tgre699-XLlUA) | [Docker Learning Resources](https://docs.docker.com/get-started/) |
+| 20 | MLOps | [MLOps Zoomcamp](https://github.com/DataTalksClub/mlops-zoomcamp) | [Full Stack Deep Learning](https://www.youtube.com/@The_Full_Stack) |
+| 20 | LLMOps and Observability | [Full Stack Deep Learning — LLM Bootcamp](https://fullstackdeeplearning.com/llm-bootcamp/) | [OpenTelemetry Documentation](https://opentelemetry.io/docs/) |
+| 21 | AI System Design and Production Engineering | [ByteByteGo](https://www.youtube.com/@ByteByteGo) | [Google Site Reliability Engineering](https://sre.google/books/) |
+| 22 | Integrated Projects, Capstone and Revision | [Full Stack Deep Learning Course](https://fullstackdeeplearning.com/course/2022/) | Original independent end-to-end project implementation |
+
+Production engineering concepts should be validated through appropriate local, distributed or cloud-based implementations.
+
+Older courses remain useful for foundational engineering principles, but framework APIs, deployment procedures and service-specific instructions should be checked against current official documentation.
+
+---
+
+### Additional Learning Channels
+
+| Channel | Learning Focus |
+| :--- | :--- |
+| [CodeWithHarry](https://www.youtube.com/@CodeWithHarry) | Python and programming explanations in Hindi |
+| [CampusX](https://www.youtube.com/channel/UCCWi3hpnq_Pe03nGxuS7isg) | Data science, machine learning, deep learning and NLP |
+| [Krish Naik](https://www.youtube.com/@krishnaik06) | Practical machine learning and Generative AI implementations |
+| [freeCodeCamp](https://www.youtube.com/@freecodecamp) | Extended technical and programming courses |
+| [Just Tim — Tableau Tutorials](https://www.youtube.com/@TableauTim) | Tableau and data visualisation |
+
+Additional channels are intended to address specific learning gaps rather than duplicate the entire curriculum.
+
+---
+
+### Recommended Learning Environment
+
+| Learning Area | Suitable Environment |
+| :--- | :--- |
+| Python, DSA and mathematics | Google Colab or local development |
+| SQL fundamentals | Notebook-based SQL or local database |
+| Database engineering | Local or hosted database environment |
+| Data analytics and machine learning | Google Colab or local development |
+| Power BI Desktop | Supported Windows environment |
+| Deep learning, NLP and Transformers | Local or notebook-based compute |
+| RAG and agent prototypes | Google Colab or local development |
+| Model fine-tuning | Suitable CPU or GPU environment, depending on requirements |
+| Docker and Kubernetes | Appropriate local or cloud environment |
+| Distributed systems and deployment | Authorised local or cloud infrastructure |
+
+Computational requirements, service limits and software compatibility should be evaluated before commencing each implementation.
+
+---
+
+### Recommended Daily Learning Approach
+
+| Activity | Duration |
+| :--- | ---: |
+| Relevant lectures and conceptual understanding | 45 minutes |
+| Independent programming and practical implementation | 90 minutes |
+| Testing, evaluation and revision | 30 minutes |
+| Documentation and reflection | 15 minutes |
+| **Total** | **180 minutes** |
+
+Learners should select relevant sections of external courses rather than attempting to complete every listed course within the allocated curriculum hours.
+
+Watching tutorials alone does not establish technical proficiency.
+
+Independent implementation, debugging, mathematical reasoning, experimentation and validation should form the primary learning evidence.
+
+---
+
+### Resource Evaluation Checklist
+
+- [ ] Select the resource relevant to the current learning objective.
+- [ ] Review the required prerequisites.
+- [ ] Identify the applicable software or framework version.
+- [ ] Understand the underlying concepts.
+- [ ] Implement relevant examples independently.
+- [ ] Verify the observed results.
+- [ ] Identify limitations and alternative approaches.
+- [ ] Document references and actual learning evidence.
+
+---
+
+### Resource Disclaimer
+
+These resources are curated according to educational relevance, technical coverage and alignment with the learning curriculum.
+
+The recommendations do not represent formal rankings, endorsements, affiliations or guarantees of learning outcomes.
+
+Not every listed course is required.
+
+Some resources may require registration, subscriptions, paid computational services or additional permissions.
+
+Course content, software versions, pricing and access conditions may change over time.
+
+All third-party educational materials remain subject to their respective ownership, copyright, licences and terms of use.
+
+Access the materials through their original sources rather than redistributing copyrighted videos or course content.
+
+---
 
 ## Licence and Attribution
 
